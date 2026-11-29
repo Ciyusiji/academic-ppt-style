@@ -1,0 +1,7 @@
+interface:
+  display_name: "Academic-ppt-style"
+  short_description: "搭配 PPT Master 制作学术风演示文稿，沿用版式并优先取用已有原图"
+  default_prompt: "用 $academic-ppt-style 配合 $ppt-master 按我的材料制作学术风 PPT，沿用指定版式并优先用原图。"
+
+policy:
+  allow_implicit_invocation: true
